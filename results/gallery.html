@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Image edit gallery</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --border: rgba(127,127,127,.35);
+      --muted: rgba(127,127,127,.8);
+    }
+    body {
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      margin: 24px;
+      line-height: 1.35;
+    }
+    header {
+      display: flex;
+      gap: 16px;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    h1 { font-size: 18px; margin: 0; }
+    .meta { color: var(--muted); font-size: 13px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background: rgba(127,127,127,.06);
+    }
+    thead th {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      background: rgba(127,127,127,.12);
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+      padding: 10px 12px;
+      text-align: left;
+    }
+    tbody td {
+      vertical-align: top;
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      padding: 12px;
+    }
+    tbody td:last-child { border-right: 0; }
+    .col-img { width: 40%; }
+    .col-prompt { width: 20%; }
+    .col-edited { width: 40%; }
+    .row-meta {
+      display: flex;
+      gap: 10px;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 8px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .row-meta .id { font-weight: 600; color: inherit; }
+    .label {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+    }
+    img {
+      max-width: 100%;
+      width: 100%;
+      height: 320px;
+      display: block;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: rgba(127,127,127,.08);
+      object-fit: contain;
+    }
+    .prompt {
+      white-space: pre-wrap;
+      font-size: 14px;
+    }
+    .path {
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--muted);
+      word-break: break-all;
+    }
+    .empty {
+      color: var(--muted);
+      font-size: 13px;
+      padding: 12px;
+      border: 1px dashed var(--border);
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Image edit gallery</h1>
+  <div class="meta">Rows: 24 • Open this file from <code>results/</code></div>
+</header>
+
+<table>
+<thead><tr>
+<th class="col-img">Input</th>
+<th class="col-prompt">Prompt</th>
+<th class="col-edited">Edited</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0001</span><span>success</span></div>
+<a href="../data/input/img_0001.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0001.jpg" alt="input img_0001" />
+</a>
+<div class="path"><code>data/input/img_0001.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Change the sky from blue to orange/red during sunset while keeping the train stationary.</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0001</span><span>success</span></div>
+<a href="../data/edited/edit_img_0001.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0001.png" alt="edited img_0001" />
+</a>
+<div class="path"><code>data/edited/edit_img_0001.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0002</span><span>success</span></div>
+<a href="../data/input/img_0002.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0002.jpg" alt="input img_0002" />
+</a>
+<div class="path"><code>data/input/img_0002.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Change the grass to emerald green.</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0002</span><span>success</span></div>
+<a href="../data/edited/edit_img_0002.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0002.png" alt="edited img_0002" />
+</a>
+<div class="path"><code>data/edited/edit_img_0002.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0003</span><span>success</span></div>
+<a href="../data/input/img_0003.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0003.jpg" alt="input img_0003" />
+</a>
+<div class="path"><code>data/input/img_0003.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Change the background to a busy city street at night</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0003</span><span>success</span></div>
+<a href="../data/edited/edit_img_0003.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0003.png" alt="edited img_0003" />
+</a>
+<div class="path"><code>data/edited/edit_img_0003.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0004</span><span>success</span></div>
+<a href="../data/input/img_0004.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0004.jpg" alt="input img_0004" />
+</a>
+<div class="path"><code>data/input/img_0004.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Change the bathroom to a modern minimalist design.</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0004</span><span>success</span></div>
+<a href="../data/edited/edit_img_0004.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0004.png" alt="edited img_0004" />
+</a>
+<div class="path"><code>data/edited/edit_img_0004.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0005</span><span>success</span></div>
+<a href="../data/input/img_0005.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0005.jpg" alt="input img_0005" />
+</a>
+<div class="path"><code>data/input/img_0005.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Change the background to a more vibrant garden setting.</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0005</span><span>success</span></div>
+<a href="../data/edited/edit_img_0005.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0005.png" alt="edited img_0005" />
+</a>
+<div class="path"><code>data/edited/edit_img_0005.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0006</span><span>success</span></div>
+<a href="../data/input/img_0006.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0006.jpg" alt="input img_0006" />
+</a>
+<div class="path"><code>data/input/img_0006.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Remove USS Arizona Memorial from the background</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0006</span><span>success</span></div>
+<a href="../data/edited/edit_img_0006.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0006.png" alt="edited img_0006" />
+</a>
+<div class="path"><code>data/edited/edit_img_0006.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0007</span><span>success</span></div>
+<a href="../data/input/img_0007.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0007.jpg" alt="input img_0007" />
+</a>
+<div class="path"><code>data/input/img_0007.jpg</code></div>
+</td>
+<td>
+<div class="prompt">A robot dog is being held by two men while they play together.</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0007</span><span>success</span></div>
+<a href="../data/edited/edit_img_0007.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0007.png" alt="edited img_0007" />
+</a>
+<div class="path"><code>data/edited/edit_img_0007.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0008</span><span>success</span></div>
+<a href="../data/input/img_0008.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0008.jpg" alt="input img_0008" />
+</a>
+<div class="path"><code>data/input/img_0008.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Change the background to a rustic wooden floor with candles on each glass.</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0008</span><span>success</span></div>
+<a href="../data/edited/edit_img_0008.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0008.png" alt="edited img_0008" />
+</a>
+<div class="path"><code>data/edited/edit_img_0008.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0009</span><span>success</span></div>
+<a href="../data/input/img_0009.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0009.jpg" alt="input img_0009" />
+</a>
+<div class="path"><code>data/input/img_0009.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Change the color of the pizzas to red and white.</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0009</span><span>success</span></div>
+<a href="../data/edited/edit_img_0009.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0009.png" alt="edited img_0009" />
+</a>
+<div class="path"><code>data/edited/edit_img_0009.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0010</span><span>success</span></div>
+<a href="../data/input/img_0010.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0010.jpg" alt="input img_0010" />
+</a>
+<div class="path"><code>data/input/img_0010.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Change the background to a rainy cityscape with misty clouds</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0010</span><span>success</span></div>
+<a href="../data/edited/edit_img_0010.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0010.png" alt="edited img_0010" />
+</a>
+<div class="path"><code>data/edited/edit_img_0010.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0011</span><span>success</span></div>
+<a href="../data/input/img_0011.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0011.jpg" alt="input img_0011" />
+</a>
+<div class="path"><code>data/input/img_0011.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Change the background to a lush green field with tall grass and colorful flowers.</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0011</span><span>success</span></div>
+<a href="../data/edited/edit_img_0011.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0011.png" alt="edited img_0011" />
+</a>
+<div class="path"><code>data/edited/edit_img_0011.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0012</span><span>success</span></div>
+<a href="../data/input/img_0012.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0012.jpg" alt="input img_0012" />
+</a>
+<div class="path"><code>data/input/img_0012.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Add more bananas to the existing bunch on the banana tree.</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0012</span><span>success</span></div>
+<a href="../data/edited/edit_img_0012.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0012.png" alt="edited img_0012" />
+</a>
+<div class="path"><code>data/edited/edit_img_0012.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0013</span><span>success</span></div>
+<a href="../data/input/img_0013.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0013.jpg" alt="input img_0013" />
+</a>
+<div class="path"><code>data/input/img_0013.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Change the background to a rustic kitchen setting.</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0013</span><span>success</span></div>
+<a href="../data/edited/edit_img_0013.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0013.png" alt="edited img_0013" />
+</a>
+<div class="path"><code>data/edited/edit_img_0013.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0014</span><span>success</span></div>
+<a href="../data/input/img_0014.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0014.jpg" alt="input img_0014" />
+</a>
+<div class="path"><code>data/input/img_0014.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Change the sky to a vibrant blue during sunrise</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0014</span><span>success</span></div>
+<a href="../data/edited/edit_img_0014.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0014.png" alt="edited img_0014" />
+</a>
+<div class="path"><code>data/edited/edit_img_0014.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0015</span><span>success</span></div>
+<a href="../data/input/img_0015.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0015.jpg" alt="input img_0015" />
+</a>
+<div class="path"><code>data/input/img_0015.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Birds stand on a new nest for a different species</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0015</span><span>success</span></div>
+<a href="../data/edited/edit_img_0015.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0015.png" alt="edited img_0015" />
+</a>
+<div class="path"><code>data/edited/edit_img_0015.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0016</span><span>success</span></div>
+<a href="../data/input/img_0016.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0016.jpg" alt="input img_0016" />
+</a>
+<div class="path"><code>data/input/img_0016.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Change the wallpaper to a calming blue gradient.</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0016</span><span>success</span></div>
+<a href="../data/edited/edit_img_0016.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0016.png" alt="edited img_0016" />
+</a>
+<div class="path"><code>data/edited/edit_img_0016.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0017</span><span>success</span></div>
+<a href="../data/input/img_0017.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0017.jpg" alt="input img_0017" />
+</a>
+<div class="path"><code>data/input/img_0017.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Change the background to a cozy living room setting while keeping the original objects.</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0017</span><span>success</span></div>
+<a href="../data/edited/edit_img_0017.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0017.png" alt="edited img_0017" />
+</a>
+<div class="path"><code>data/edited/edit_img_0017.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0018</span><span>success</span></div>
+<a href="../data/input/img_0018.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0018.jpg" alt="input img_0018" />
+</a>
+<div class="path"><code>data/input/img_0018.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Nighttime cityscape at sunset, with the man&#x27;s silhouette against the fading light.</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0018</span><span>success</span></div>
+<a href="../data/edited/edit_img_0018.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0018.png" alt="edited img_0018" />
+</a>
+<div class="path"><code>data/edited/edit_img_0018.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0019</span><span>success</span></div>
+<a href="../data/input/img_0019.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0019.jpg" alt="input img_0019" />
+</a>
+<div class="path"><code>data/input/img_0019.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Change the room&#x27;s wallpaper to a calming blue gradient.</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0019</span><span>success</span></div>
+<a href="../data/edited/edit_img_0019.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0019.png" alt="edited img_0019" />
+</a>
+<div class="path"><code>data/edited/edit_img_0019.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0020</span><span>success</span></div>
+<a href="../data/input/img_0020.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0020.jpg" alt="input img_0020" />
+</a>
+<div class="path"><code>data/input/img_0020.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Change the background to a lush green meadow.</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0020</span><span>success</span></div>
+<a href="../data/edited/edit_img_0020.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0020.png" alt="edited img_0020" />
+</a>
+<div class="path"><code>data/edited/edit_img_0020.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0021</span><span>success</span></div>
+<a href="../data/input/img_0021.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0021.jpg" alt="input img_0021" />
+</a>
+<div class="path"><code>data/input/img_0021.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Change the grass to a vibrant green.</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0021</span><span>success</span></div>
+<a href="../data/edited/edit_img_0021.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0021.png" alt="edited img_0021" />
+</a>
+<div class="path"><code>data/edited/edit_img_0021.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0022</span><span>success</span></div>
+<a href="../data/input/img_0022.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0022.jpg" alt="input img_0022" />
+</a>
+<div class="path"><code>data/input/img_0022.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Change the sky to a serene blue during sunrise over the clock tower.</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0022</span><span>success</span></div>
+<a href="../data/edited/edit_img_0022.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0022.png" alt="edited img_0022" />
+</a>
+<div class="path"><code>data/edited/edit_img_0022.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0023</span><span>success</span></div>
+<a href="../data/input/img_0023.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0023.jpg" alt="input img_0023" />
+</a>
+<div class="path"><code>data/input/img_0023.jpg</code></div>
+</td>
+<td>
+<div class="prompt">A sunset sky behind the kite at the beach</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0023</span><span>success</span></div>
+<a href="../data/edited/edit_img_0023.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0023.png" alt="edited img_0023" />
+</a>
+<div class="path"><code>data/edited/edit_img_0023.png</code></div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="row-meta"><span class="id">img_0024</span><span>success</span></div>
+<a href="../data/input/img_0024.jpg" target="_blank" rel="noreferrer">
+<img src="../data/input/img_0024.jpg" alt="input img_0024" />
+</a>
+<div class="path"><code>data/input/img_0024.jpg</code></div>
+</td>
+<td>
+<div class="prompt">Train moves through foggy landscape</div>
+</td>
+<td>
+<div class="row-meta"><span class="id">img_0024</span><span>success</span></div>
+<a href="../data/edited/edit_img_0024.png" target="_blank" rel="noreferrer">
+<img src="../data/edited/edit_img_0024.png" alt="edited img_0024" />
+</a>
+<div class="path"><code>data/edited/edit_img_0024.png</code></div>
+</td>
+</tr>
+</tbody></table></body></html>

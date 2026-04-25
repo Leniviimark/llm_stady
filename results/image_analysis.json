@@ -1,0 +1,255 @@
+[
+  {
+    "image_id": "img_0001",
+    "file_name": "img_0001.jpg",
+    "source_path": "data/input/img_0001.jpg",
+    "caption": "A train is traveling down the tracks",
+    "objects": [
+      "train",
+      "a"
+    ],
+    "raw_response": "[caption]\nA train is traveling down the tracks\n\na train is traveling down the tracks\n\na train is traveling down the tracks\n\na train is traveling down the tracks\n\na train is traveling down the tracks\n\na train is traveling down the tracks\n\na train\n\n[objects]\ntrain\n\na train is seen on the tracks\n\na train is seen on the tracks\n\na train is seen on the tracks\n\na train is seen on the tracks\n\na train is seen on the tracks\n\na train is seen on the tracks\n\na train is seen on the tracks\n\na train is seen on the tracks\n\na train is seen on the tracks\n\na train is seen on the tracks\n\na train is seen on the tracks\n\na train is seen on the tracks\n\na"
+  },
+  {
+    "image_id": "img_0002",
+    "file_name": "img_0002.jpg",
+    "source_path": "data/input/img_0002.jpg",
+    "caption": "A man is playing frisbee in a field",
+    "objects": [
+      "separated by commas (example: person",
+      "dog",
+      "tree",
+      "sky). aim for 8–15 items",
+      "short nouns"
+    ],
+    "raw_response": "[caption]\nA man is playing frisbee in a field\n\nQuestion: Describe this photo in one English sentence. Answer: A man is playing frisbee in a field\n\nQuestion: Describe this photo in one English sentence. Answer: A man is playing fris\n\n[objects]\nQuestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer:\n\nQuestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer:\n\nQuestion: List visible things as nouns only, separated by commas (example: person, dog, tree"
+  },
+  {
+    "image_id": "img_0003",
+    "file_name": "img_0003.jpg",
+    "source_path": "data/input/img_0003.jpg",
+    "caption": "A street sign is shown on a pole",
+    "objects": [
+      "parking lot"
+    ],
+    "raw_response": "[caption]\nA street sign is shown on a pole\n\nquestion: Describe this photo in one English sentence. Answer: A street sign is shown on a pole\n\nquestion: Describe this photo in one English sentence. Answer: A street sign is shown on a pole\n\n[objects]\nparking lot\n\nquestion: list visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: parking lot\n\nquestion: list visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: parking lot\n\nquestion: list visible things as nouns only, separated by commas (example"
+  },
+  {
+    "image_id": "img_0004",
+    "file_name": "img_0004.jpg",
+    "source_path": "data/input/img_0004.jpg",
+    "caption": "A bathroom",
+    "objects": [
+      "toilet"
+    ],
+    "raw_response": "[caption]\nA bathroom\n\nQuestion: Describe this photo in one English sentence. Answer: A bathroom\n\nQuestion: Describe this photo in one English sentence. Answer: A bathroom\n\nQuestion: Describe this photo in one English sentence. Answer: A bathroom\n\nQuestion\n\n[objects]\nToilet\n\nQuestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: Toilet\n\nQuestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: Toilet\n\nQuestion: List visible things as nouns only, separated by commas (example"
+  },
+  {
+    "image_id": "img_0005",
+    "file_name": "img_0005.jpg",
+    "source_path": "data/input/img_0005.jpg",
+    "caption": "A vase of flowers, a vase of vases, a",
+    "objects": [
+      "vase",
+      "tin can"
+    ],
+    "raw_response": "[caption]\nA vase of flowers, a vase of vases, a vase of vases, a vase of vases, a vase of vases, a vase of vases, a vase of vases, a vase of vases, a\n\n[objects]\na vase, a tin can, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase, a vase,"
+  },
+  {
+    "image_id": "img_0006",
+    "file_name": "img_0006.jpg",
+    "source_path": "data/input/img_0006.jpg",
+    "caption": "A man is talking on a phone",
+    "objects": [
+      "uss arizona memorial",
+      "man on the phone"
+    ],
+    "raw_response": "[caption]\nA man is talking on a phone\n\nQuestion: Describe this photo in one English sentence. Answer: A man is talking on a phone\n\nQuestion: Describe this photo in one English sentence. Answer: A man is talking on a phone\n\nQuestion: Desc\n\n[objects]\nthe USS Arizona Memorial\n\nman on the phone\n\nman on the phone\n\nman on the phone\n\nman on the phone\n\nman on the phone\n\nman on the phone\n\nman on the phone\n\nman on the phone\n\nman on the phone\n\nman on the phone\n\nman on the phone\n\nman on the phone\n\nman on the phone\n\nman on the phone\n\nman on the phone\n\nman on the phone\n\nman on the phone\n\nman on the phone"
+  },
+  {
+    "image_id": "img_0007",
+    "file_name": "img_0007.jpg",
+    "source_path": "data/input/img_0007.jpg",
+    "caption": "The men are playing with a robot dog",
+    "objects": [
+      "dog"
+    ],
+    "raw_response": "[caption]\nThe men are playing with a robot dog\n\nQuestion: Describe this photo in one English sentence. Answer: The men are playing with a robot dog\n\nQuestion: Describe this photo in one English sentence. Answer: The men are playing with a robot dog\n\n[objects]\ndog\n\nQuestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: dog\n\nQuestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: dog\n\nQuestion: List visible things as nouns only, separated by commas (example: person,"
+  },
+  {
+    "image_id": "img_0008",
+    "file_name": "img_0008.jpg",
+    "source_path": "data/input/img_0008.jpg",
+    "caption": "A woman is standing in front of a row of wine glasses",
+    "objects": [
+      "wine",
+      "woman in black shirt",
+      "woman"
+    ],
+    "raw_response": "[caption]\nA woman is standing in front of a row of wine glasses\n\nwoman standing in front of a row of wine glasses\n\nwoman standing in front of a row of wine glasses\n\nwoman standing in front of a row of wine glasses\n\nwoman standing in front of a\n\n[objects]\nwine\n\nwoman in black shirt\n\nwoman in black shirt\n\nwoman in black shirt\n\nwoman in black shirt\n\nwoman in black shirt\n\nwoman in black shirt\n\nwoman in black shirt\n\nwoman in black shirt\n\nwoman in black shirt\n\nwoman in black shirt\n\nwoman in black shirt\n\nwoman in black shirt\n\nwoman in black shirt\n\nwoman in black shirt\n\nwoman in black shirt\n\nwoman in black shirt\n\nwoman in black shirt\n\nwoman in black shirt\n\nwoman"
+  },
+  {
+    "image_id": "img_0009",
+    "file_name": "img_0009.jpg",
+    "source_path": "data/input/img_0009.jpg",
+    "caption": "Two pizzas pizza, pizza, pizza, pizza,",
+    "objects": [
+      "pizza"
+    ],
+    "raw_response": "[caption]\nTwo pizzas\n\npizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza,\n\n[objects]\npizza\n\npizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza, pizza,"
+  },
+  {
+    "image_id": "img_0010",
+    "file_name": "img_0010.jpg",
+    "source_path": "data/input/img_0010.jpg",
+    "caption": "A group of people standing outside a building with umbrellas",
+    "objects": [
+      "people"
+    ],
+    "raw_response": "[caption]\nA group of people standing outside a building with umbrellas\n\nquestion: Describe this photo in one English sentence. Answer: A group of people standing outside a building with umbrellas\n\nquestion: Describe this photo in one English sentence. Answer: A group\n\n[objects]\npeople\n\nquestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: people\n\nquestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: people\n\nquestion: List visible things as nouns only, separated by commas (example: person,"
+  },
+  {
+    "image_id": "img_0011",
+    "file_name": "img_0011.jpg",
+    "source_path": "data/input/img_0011.jpg",
+    "caption": "A woman is selling fruit and vegetables under an umbrella in a field",
+    "objects": [
+      "stand selling fruit"
+    ],
+    "raw_response": "[caption]\nA woman is selling fruit and vegetables under an umbrella in a field\n\na woman is selling fruit and vegetables under an umbrella in a field\n\na woman is selling fruit and vegetables under an umbrella in a field\n\na woman is selling fruit and vegetables under an umbrella in\n\n[objects]\na stand selling fruit\n\na stand selling fruit\n\na stand selling fruit\n\na stand selling fruit\n\na stand selling fruit\n\na stand selling fruit\n\na stand selling fruit\n\na stand selling fruit\n\na stand selling fruit\n\na stand selling fruit\n\na stand selling fruit\n\na stand selling fruit\n\na stand selling fruit\n\na stand selling fruit\n\na stand selling fruit\n\na stand selling fruit\n\na stand selling fruit\n\na stand selling fruit\n\na stand selling fruit"
+  },
+  {
+    "image_id": "img_0012",
+    "file_name": "img_0012.jpg",
+    "source_path": "data/input/img_0012.jpg",
+    "caption": "A bunch of bananas a bunch of bananas",
+    "objects": [
+      "banana tree"
+    ],
+    "raw_response": "[caption]\nA bunch of bananas\n\na bunch of bananas\n\na bunch of bananas\n\na bunch of bananas\n\na bunch of bananas\n\na bunch of bananas\n\na bunch of bananas\n\na bunch of bananas\n\na bunch of bananas\n\na bunch\n\n[objects]\nbanana tree\n\nquestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: banana tree\n\nquestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: banana tree\n\nquestion: List visible things as nouns only, separated by commas (example"
+  },
+  {
+    "image_id": "img_0013",
+    "file_name": "img_0013.jpg",
+    "source_path": "data/input/img_0013.jpg",
+    "caption": "A woman is sitting at a table with a pizza box and two pizzas",
+    "objects": [
+      "pizza"
+    ],
+    "raw_response": "[caption]\nA woman is sitting at a table with a pizza box and two pizzas\n\nQuestion: Describe this photo in one English sentence. Answer: A woman is sitting at a table with a pizza box and two pizzas\n\nQuestion: Describe this photo in one English\n\n[objects]\npizza\n\nquestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: pizza\n\nquestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: pizza\n\nquestion: List visible things as nouns only, separated by commas (example: person,"
+  },
+  {
+    "image_id": "img_0014",
+    "file_name": "img_0014.jpg",
+    "source_path": "data/input/img_0014.jpg",
+    "caption": "The kites are flying in the sky",
+    "objects": [
+      "kites"
+    ],
+    "raw_response": "[caption]\nThe kites are flying in the sky\n\nquestion: Describe this photo in one English sentence. Answer: The kites are flying in the sky\n\nquestion: Describe this photo in one English sentence. Answer: The kites are flying in the sky\n\n[objects]\nkites\n\nquestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: kites\n\nquestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: kites\n\nquestion: List visible things as nouns only, separated by commas (example"
+  },
+  {
+    "image_id": "img_0015",
+    "file_name": "img_0015.jpg",
+    "source_path": "data/input/img_0015.jpg",
+    "caption": "The birds are standing on the nest two storks are standing on a nest",
+    "objects": [
+      "storks",
+      "two storks on a nest",
+      "two storks on"
+    ],
+    "raw_response": "[caption]\nThe birds are standing on the nest\n\ntwo storks are standing on a nest\n\ntwo storks are standing on a nest\n\ntwo storks are standing on a nest\n\ntwo storks are standing on a nest\n\ntwo storks are standing on a\n\n[objects]\nstorks\n\ntwo storks on a nest\n\ntwo storks on a nest\n\ntwo storks on a nest\n\ntwo storks on a nest\n\ntwo storks on a nest\n\ntwo storks on a nest\n\ntwo storks on a nest\n\ntwo storks on a nest\n\ntwo storks on a nest\n\ntwo storks on a nest\n\ntwo storks on a nest\n\ntwo storks on a nest\n\ntwo storks on a nest\n\ntwo storks on"
+  },
+  {
+    "image_id": "img_0016",
+    "file_name": "img_0016.jpg",
+    "source_path": "data/input/img_0016.jpg",
+    "caption": "A bedroom with a bunk bed",
+    "objects": [
+      "bunk beds"
+    ],
+    "raw_response": "[caption]\nA bedroom with a bunk bed\n\nQuestion: Describe this photo in one English sentence. Answer: A bedroom with a bunk bed\n\nQuestion: Describe this photo in one English sentence. Answer: A bedroom with a bunk bed\n\nQuestion: Describe this photo\n\n[objects]\nbunk beds\n\nquestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: bunk beds\n\nquestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: bunk beds\n\nquestion: List visible things as nouns only, separated by commas (example"
+  },
+  {
+    "image_id": "img_0017",
+    "file_name": "img_0017.jpg",
+    "source_path": "data/input/img_0017.jpg",
+    "caption": "A man and a woman are standing in a kitchen",
+    "objects": [
+      "kitchen",
+      "man",
+      "woman standing in a kitchen"
+    ],
+    "raw_response": "[caption]\nA man and a woman are standing in a kitchen\n\na man and a woman are standing in a kitchen\n\na man and a woman are standing in a kitchen\n\na man and a woman are standing in a kitchen\n\na man and a woman are standing in\n\n[objects]\nkitchen\n\na man and a woman standing in a kitchen\n\na man and a woman standing in a kitchen\n\na man and a woman standing in a kitchen\n\na man and a woman standing in a kitchen\n\na man and a woman standing in a kitchen\n\na man and a woman standing in a kitchen\n\na man and a woman standing in a kitchen\n\na man and a woman standing in a kitchen\n\na man and a woman standing in a kitchen\n\na man and a woman standing in a kitchen"
+  },
+  {
+    "image_id": "img_0018",
+    "file_name": "img_0018.jpg",
+    "source_path": "data/input/img_0018.jpg",
+    "caption": "The man is walking along the tracks",
+    "objects": [
+      "train"
+    ],
+    "raw_response": "[caption]\nThe man is walking along the tracks\n\nQuestion: Describe this photo in one English sentence. Answer: The man is walking along the tracks\n\nQuestion: Describe this photo in one English sentence. Answer: The man is walking along the tracks\n\nQuestion: Desc\n\n[objects]\ntrain\n\nquestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: train\n\nquestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: train\n\nquestion: List visible things as nouns only, separated by commas (example: person,"
+  },
+  {
+    "image_id": "img_0019",
+    "file_name": "img_0019.jpg",
+    "source_path": "data/input/img_0019.jpg",
+    "caption": "The room is filled with furniture, including a rocking chair, a bookcase, and a piano",
+    "objects": [
+      "[ ]"
+    ],
+    "raw_response": "[caption]\nThe room is filled with furniture, including a rocking chair, a bookcase, and a piano\n\n[image]\n\n[image]\n\n[image]\n\n[image]\n\n[image]\n\n[image]\n\n[image]\n\n[objects]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]\n[ ]"
+  },
+  {
+    "image_id": "img_0020",
+    "file_name": "img_0020.jpg",
+    "source_path": "data/input/img_0020.jpg",
+    "caption": "The elephant is walking in the grass",
+    "objects": [
+      "elephant"
+    ],
+    "raw_response": "[caption]\nThe elephant is walking in the grass\n\nElephant in the grass\n\nElephant in the grass\n\nElephant in the grass\n\nElephant in the grass\n\nElephant in the grass\n\nElephant in the grass\n\nElephant in the grass\n\n[objects]\nelephant\n\nQuestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: elephant\n\nQuestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: elephant\n\nQuestion: List visible things as nouns only, separated by commas (example: person,"
+  },
+  {
+    "image_id": "img_0021",
+    "file_name": "img_0021.jpg",
+    "source_path": "data/input/img_0021.jpg",
+    "caption": "A group of sheep are standing in a field",
+    "objects": [
+      "sheep are visible."
+    ],
+    "raw_response": "[caption]\nA group of sheep are standing in a field\n\nSheep are a very important part of New Zealand's economy, and the sheep industry is worth $1.5 billion a year.\n\nSheep are a very important part of New Zealand's economy, and the sheep\n\n[objects]\nThe sheep are visible.\n\nQuestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: The sheep are visible.\n\nQuestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: The sheep are visible.\n\nQuestion: List visible things as noun"
+  },
+  {
+    "image_id": "img_0022",
+    "file_name": "img_0022.jpg",
+    "source_path": "data/input/img_0022.jpg",
+    "caption": "A clock tower",
+    "objects": [
+      "clock tower"
+    ],
+    "raw_response": "[caption]\nA clock tower\n\nquestion: Describe this photo in one English sentence. Answer: A clock tower\n\nquestion: Describe this photo in one English sentence. Answer: A clock tower\n\nquestion: Describe this photo in one English sentence. Answer: A clock\n\n[objects]\nclock tower\n\nquestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: clock tower\n\nquestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: clock tower\n\nquestion: List visible things as nouns only, separated by commas (example"
+  },
+  {
+    "image_id": "img_0023",
+    "file_name": "img_0023.jpg",
+    "source_path": "data/input/img_0023.jpg",
+    "caption": "The man is flying a kite on the beach",
+    "objects": [
+      "kite"
+    ],
+    "raw_response": "[caption]\nThe man is flying a kite on the beach\n\nQuestion: Describe this photo in one English sentence. Answer: The man is flying a kite on the beach\n\nQuestion: Describe this photo in one English sentence. Answer: The man is flying a k\n\n[objects]\nkite\n\nquestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: kite\n\nquestion: List visible things as nouns only, separated by commas (example: person, dog, tree, sky). Aim for 8–15 items; short nouns, no full sentences. Answer: kite\n\nquestion: List visible things as nouns only, separated by commas (example"
+  },
+  {
+    "image_id": "img_0024",
+    "file_name": "img_0024.jpg",
+    "source_path": "data/input/img_0024.jpg",
+    "caption": "The train is moving",
+    "objects": [
+      "train"
+    ],
+    "raw_response": "[caption]\nThe train is moving\n\nThe train is moving\n\nThe train is moving\n\nThe train is moving\n\nThe train is moving\n\nThe train is moving\n\nThe train is moving\n\nThe train is moving\n\nThe train is moving\n\nThe train\n\n[objects]\nThe train\n\nThe train is visible in the background of this photo\n\nThe train is visible in the background of this photo\n\nThe train is visible in the background of this photo\n\nThe train is visible in the background of this photo\n\nThe train is visible in the background of this photo\n\nThe train is visible in the background of this photo\n\nThe train is visible in the background of this photo\n\nThe train is visible in the background of this photo\n\nThe train is visible in the background of this photo"
+  }
+]

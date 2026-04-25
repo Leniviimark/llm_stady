@@ -1,0 +1,327 @@
+[
+  {
+    "image_id": "img_0001",
+    "file_name": "img_0001.jpg",
+    "source_image": "data/input/img_0001.jpg",
+    "caption": "A train is traveling down the tracks",
+    "objects": [
+      "train",
+      "a"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Change the sky from blue to orange/red during sunset while keeping the train stationary.",
+    "edited_image": "data/edited/edit_img_0001.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0002",
+    "file_name": "img_0002.jpg",
+    "source_image": "data/input/img_0002.jpg",
+    "caption": "A man is playing frisbee in a field",
+    "objects": [
+      "separated by commas (example: person",
+      "dog",
+      "tree",
+      "sky). aim for 8–15 items",
+      "short nouns"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Change the grass to emerald green.",
+    "edited_image": "data/edited/edit_img_0002.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0003",
+    "file_name": "img_0003.jpg",
+    "source_image": "data/input/img_0003.jpg",
+    "caption": "A street sign is shown on a pole",
+    "objects": [
+      "parking lot"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Change the background to a busy city street at night",
+    "edited_image": "data/edited/edit_img_0003.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0004",
+    "file_name": "img_0004.jpg",
+    "source_image": "data/input/img_0004.jpg",
+    "caption": "A bathroom",
+    "objects": [
+      "toilet"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Change the bathroom to a modern minimalist design.",
+    "edited_image": "data/edited/edit_img_0004.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0005",
+    "file_name": "img_0005.jpg",
+    "source_image": "data/input/img_0005.jpg",
+    "caption": "A vase of flowers, a vase of vases, a",
+    "objects": [
+      "vase",
+      "tin can"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Change the background to a more vibrant garden setting.",
+    "edited_image": "data/edited/edit_img_0005.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0006",
+    "file_name": "img_0006.jpg",
+    "source_image": "data/input/img_0006.jpg",
+    "caption": "A man is talking on a phone",
+    "objects": [
+      "uss arizona memorial",
+      "man on the phone"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Remove USS Arizona Memorial from the background",
+    "edited_image": "data/edited/edit_img_0006.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0007",
+    "file_name": "img_0007.jpg",
+    "source_image": "data/input/img_0007.jpg",
+    "caption": "The men are playing with a robot dog",
+    "objects": [
+      "dog"
+    ],
+    "edit_type": "simple_object_addition",
+    "edit_prompt": "A robot dog is being held by two men while they play together.",
+    "edited_image": "data/edited/edit_img_0007.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0008",
+    "file_name": "img_0008.jpg",
+    "source_image": "data/input/img_0008.jpg",
+    "caption": "A woman is standing in front of a row of wine glasses",
+    "objects": [
+      "wine",
+      "woman in black shirt",
+      "woman"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Change the background to a rustic wooden floor with candles on each glass.",
+    "edited_image": "data/edited/edit_img_0008.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0009",
+    "file_name": "img_0009.jpg",
+    "source_image": "data/input/img_0009.jpg",
+    "caption": "Two pizzas pizza, pizza, pizza, pizza,",
+    "objects": [
+      "pizza"
+    ],
+    "edit_type": "color_style",
+    "edit_prompt": "Change the color of the pizzas to red and white.",
+    "edited_image": "data/edited/edit_img_0009.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0010",
+    "file_name": "img_0010.jpg",
+    "source_image": "data/input/img_0010.jpg",
+    "caption": "A group of people standing outside a building with umbrellas",
+    "objects": [
+      "people"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Change the background to a rainy cityscape with misty clouds",
+    "edited_image": "data/edited/edit_img_0010.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0011",
+    "file_name": "img_0011.jpg",
+    "source_image": "data/input/img_0011.jpg",
+    "caption": "A woman is selling fruit and vegetables under an umbrella in a field",
+    "objects": [
+      "stand selling fruit"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Change the background to a lush green field with tall grass and colorful flowers.",
+    "edited_image": "data/edited/edit_img_0011.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0012",
+    "file_name": "img_0012.jpg",
+    "source_image": "data/input/img_0012.jpg",
+    "caption": "A bunch of bananas a bunch of bananas",
+    "objects": [
+      "banana tree"
+    ],
+    "edit_type": "simple_object_addition",
+    "edit_prompt": "Add more bananas to the existing bunch on the banana tree.",
+    "edited_image": "data/edited/edit_img_0012.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0013",
+    "file_name": "img_0013.jpg",
+    "source_image": "data/input/img_0013.jpg",
+    "caption": "A woman is sitting at a table with a pizza box and two pizzas",
+    "objects": [
+      "pizza"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Change the background to a rustic kitchen setting.",
+    "edited_image": "data/edited/edit_img_0013.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0014",
+    "file_name": "img_0014.jpg",
+    "source_image": "data/input/img_0014.jpg",
+    "caption": "The kites are flying in the sky",
+    "objects": [
+      "kites"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Change the sky to a vibrant blue during sunrise",
+    "edited_image": "data/edited/edit_img_0014.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0015",
+    "file_name": "img_0015.jpg",
+    "source_image": "data/input/img_0015.jpg",
+    "caption": "The birds are standing on the nest two storks are standing on a nest",
+    "objects": [
+      "storks",
+      "two storks on a nest",
+      "two storks on"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Birds stand on a new nest for a different species",
+    "edited_image": "data/edited/edit_img_0015.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0016",
+    "file_name": "img_0016.jpg",
+    "source_image": "data/input/img_0016.jpg",
+    "caption": "A bedroom with a bunk bed",
+    "objects": [
+      "bunk beds"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Change the wallpaper to a calming blue gradient.",
+    "edited_image": "data/edited/edit_img_0016.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0017",
+    "file_name": "img_0017.jpg",
+    "source_image": "data/input/img_0017.jpg",
+    "caption": "A man and a woman are standing in a kitchen",
+    "objects": [
+      "kitchen",
+      "man",
+      "woman standing in a kitchen"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Change the background to a cozy living room setting while keeping the original objects.",
+    "edited_image": "data/edited/edit_img_0017.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0018",
+    "file_name": "img_0018.jpg",
+    "source_image": "data/input/img_0018.jpg",
+    "caption": "The man is walking along the tracks",
+    "objects": [
+      "train"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Nighttime cityscape at sunset, with the man's silhouette against the fading light.",
+    "edited_image": "data/edited/edit_img_0018.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0019",
+    "file_name": "img_0019.jpg",
+    "source_image": "data/input/img_0019.jpg",
+    "caption": "The room is filled with furniture, including a rocking chair, a bookcase, and a piano",
+    "objects": [
+      "[ ]"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Change the room's wallpaper to a calming blue gradient.",
+    "edited_image": "data/edited/edit_img_0019.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0020",
+    "file_name": "img_0020.jpg",
+    "source_image": "data/input/img_0020.jpg",
+    "caption": "The elephant is walking in the grass",
+    "objects": [
+      "elephant"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Change the background to a lush green meadow.",
+    "edited_image": "data/edited/edit_img_0020.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0021",
+    "file_name": "img_0021.jpg",
+    "source_image": "data/input/img_0021.jpg",
+    "caption": "A group of sheep are standing in a field",
+    "objects": [
+      "sheep are visible."
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Change the grass to a vibrant green.",
+    "edited_image": "data/edited/edit_img_0021.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0022",
+    "file_name": "img_0022.jpg",
+    "source_image": "data/input/img_0022.jpg",
+    "caption": "A clock tower",
+    "objects": [
+      "clock tower"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Change the sky to a serene blue during sunrise over the clock tower.",
+    "edited_image": "data/edited/edit_img_0022.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0023",
+    "file_name": "img_0023.jpg",
+    "source_image": "data/input/img_0023.jpg",
+    "caption": "The man is flying a kite on the beach",
+    "objects": [
+      "kite"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "A sunset sky behind the kite at the beach",
+    "edited_image": "data/edited/edit_img_0023.png",
+    "status": "success"
+  },
+  {
+    "image_id": "img_0024",
+    "file_name": "img_0024.jpg",
+    "source_image": "data/input/img_0024.jpg",
+    "caption": "The train is moving",
+    "objects": [
+      "train"
+    ],
+    "edit_type": "background_change",
+    "edit_prompt": "Train moves through foggy landscape",
+    "edited_image": "data/edited/edit_img_0024.png",
+    "status": "success"
+  }
+]

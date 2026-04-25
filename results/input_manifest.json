@@ -1,0 +1,170 @@
+[
+  {
+    "image_id": "img_0001",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 74754,
+    "original_file_name": "000000335236.jpg",
+    "local_path": "data/input/img_0001.jpg"
+  },
+  {
+    "image_id": "img_0002",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 21922,
+    "original_file_name": "000000303814.jpg",
+    "local_path": "data/input/img_0002.jpg"
+  },
+  {
+    "image_id": "img_0003",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 82868,
+    "original_file_name": "000000281108.jpg",
+    "local_path": "data/input/img_0003.jpg"
+  },
+  {
+    "image_id": "img_0004",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 30568,
+    "original_file_name": "000000250240.jpg",
+    "local_path": "data/input/img_0004.jpg"
+  },
+  {
+    "image_id": "img_0005",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 107086,
+    "original_file_name": "000000326064.jpg",
+    "local_path": "data/input/img_0005.jpg"
+  },
+  {
+    "image_id": "img_0006",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 110200,
+    "original_file_name": "000000259243.jpg",
+    "local_path": "data/input/img_0006.jpg"
+  },
+  {
+    "image_id": "img_0007",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 36345,
+    "original_file_name": "000000362399.jpg",
+    "local_path": "data/input/img_0007.jpg"
+  },
+  {
+    "image_id": "img_0008",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 62779,
+    "original_file_name": "000000051110.jpg",
+    "local_path": "data/input/img_0008.jpg"
+  },
+  {
+    "image_id": "img_0009",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 85440,
+    "original_file_name": "000000505895.jpg",
+    "local_path": "data/input/img_0009.jpg"
+  },
+  {
+    "image_id": "img_0010",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 115377,
+    "original_file_name": "000000177666.jpg",
+    "local_path": "data/input/img_0010.jpg"
+  },
+  {
+    "image_id": "img_0011",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 116760,
+    "original_file_name": "000000215534.jpg",
+    "local_path": "data/input/img_0011.jpg"
+  },
+  {
+    "image_id": "img_0012",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 69818,
+    "original_file_name": "000000198508.jpg",
+    "local_path": "data/input/img_0012.jpg"
+  },
+  {
+    "image_id": "img_0013",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 119121,
+    "original_file_name": "000000012576.jpg",
+    "local_path": "data/input/img_0013.jpg"
+  },
+  {
+    "image_id": "img_0014",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 69122,
+    "original_file_name": "000000172492.jpg",
+    "local_path": "data/input/img_0014.jpg"
+  },
+  {
+    "image_id": "img_0015",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 24446,
+    "original_file_name": "000000444543.jpg",
+    "local_path": "data/input/img_0015.jpg"
+  },
+  {
+    "image_id": "img_0016",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 85423,
+    "original_file_name": "000000238138.jpg",
+    "local_path": "data/input/img_0016.jpg"
+  },
+  {
+    "image_id": "img_0017",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 118646,
+    "original_file_name": "000000520264.jpg",
+    "local_path": "data/input/img_0017.jpg"
+  },
+  {
+    "image_id": "img_0018",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 80886,
+    "original_file_name": "000000234700.jpg",
+    "local_path": "data/input/img_0018.jpg"
+  },
+  {
+    "image_id": "img_0019",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 65980,
+    "original_file_name": "000000508398.jpg",
+    "local_path": "data/input/img_0019.jpg"
+  },
+  {
+    "image_id": "img_0020",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 42073,
+    "original_file_name": "000000299444.jpg",
+    "local_path": "data/input/img_0020.jpg"
+  },
+  {
+    "image_id": "img_0021",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 90049,
+    "original_file_name": "000000091968.jpg",
+    "local_path": "data/input/img_0021.jpg"
+  },
+  {
+    "image_id": "img_0022",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 69240,
+    "original_file_name": "000000521296.jpg",
+    "local_path": "data/input/img_0022.jpg"
+  },
+  {
+    "image_id": "img_0023",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 63041,
+    "original_file_name": "000000132670.jpg",
+    "local_path": "data/input/img_0023.jpg"
+  },
+  {
+    "image_id": "img_0024",
+    "dataset_name": "phiyodr/coco2017",
+    "dataset_index": 58360,
+    "original_file_name": "000000160433.jpg",
+    "local_path": "data/input/img_0024.jpg"
+  }
+]

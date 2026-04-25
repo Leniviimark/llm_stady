@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "llm-stady"
+version = "0.1.0"
+description = "Production-style pipeline: COCO subset → BLIP-2 captions → Qwen edit prompts → ComfyUI batch image edit → portable JSON/HTML gallery"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "accelerate>=0.28.0",
+    "datasets>=2.18.0",
+    "diffusers>=0.27.0",
+    "huggingface-hub>=0.21.0",
+    "numpy>=1.26.0",
+    "pillow>=10.0.0",
+    "python-dotenv>=1.0.0",
+    "safetensors>=0.6.2",
+    "sentencepiece>=0.1.99",
+    "torch>=2.1.0",
+    "torchvision>=0.16.0",
+    "tqdm>=4.66.0",
+    "transformers>=4.40.0",
+    "requests>=2.32.0",
+]
+
+# Windows/Linux: install CUDA-enabled torch/torchvision from PyTorch (PyPI default is CPU-only).
+[[tool.uv.index]]
+name = "pytorch-cu124"
+url = "https://download.pytorch.org/whl/cu124"
+explicit = true
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cu124", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+torchvision = [
+    { index = "pytorch-cu124", marker = "sys_platform == 'linux' or sys_platform == 'win32'" },
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
